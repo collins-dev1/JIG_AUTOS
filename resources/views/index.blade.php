@@ -1406,7 +1406,7 @@
         <div class="page-hero-pattern"></div>
         <div>
           <div class="page-hero-sub">Reach Out</div>
-          <h1 class="page-hero-title">Contact <span class="gold">Us</span></h1>
+          <h1 class="page-hero-title">Contact us <span class="gold">Us</span></h1>
         </div>
       </div>
 
